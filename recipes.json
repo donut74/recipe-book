@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "김치볶음밥",
+    "category": "밥·면",
+    "summary": "계란 두 개와 치즈를 올린 든든한 한 그릇",
+    "cook_time": 15,
+    "ingredients": "밥, 김치, 돼지고기, 계란, 모짜렐라 치즈, 고춧가루, 간장",
+    "steps": "1. 돼지고기를 먼저 볶아 기름을 낸다\n2. 김치와 고춧가루를 넣고 함께 볶는다\n3. 밥을 넣고 간장으로 간을 맞춰 볶는다\n4. 계란을 올리고 치즈를 뿌려 뚜껑을 덮어 녹인다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/kimchi_fried_rice.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "얼큰 두부 우동",
+    "category": "밥·면",
+    "summary": "두부와 고기가 듬뿍 들어간 칼칼한 우동",
+    "cook_time": 20,
+    "ingredients": "우동면, 두부, 돼지고기, 고춧가루, 다진 마늘, 간장, 대파",
+    "steps": "1. 냄비에 고기와 고춧가루, 다진 마늘을 볶는다\n2. 물을 붓고 간장으로 간을 해 끓인다\n3. 두부를 넣고 한소끔 끓인다\n4. 우동면을 넣고 2~3분 더 끓인다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/tofu_udon.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "된장찌개",
+    "category": "찌개",
+    "summary": "팽이버섯과 애호박을 넣은 구수한 집 된장찌개",
+    "cook_time": 20,
+    "ingredients": "된장, 두부, 애호박, 팽이버섯, 소고기, 다진 마늘, 고추",
+    "steps": "1. 소고기를 살짝 볶다가 물을 붓는다\n2. 된장을 풀고 애호박을 넣어 끓인다\n3. 두부와 다진 마늘을 넣는다\n4. 팽이버섯과 고추를 넣고 한 번 더 끓인다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/doenjang_stew.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "치즈 순두부찌개",
+    "category": "찌개",
+    "summary": "치즈를 녹여 더 부드러운 순두부찌개",
+    "cook_time": 20,
+    "ingredients": "순두부, 돼지고기, 김치, 대파, 고춧가루, 계란, 슬라이스 치즈",
+    "steps": "1. 고기와 김치, 고춧가루를 볶아 고추기름을 낸다\n2. 물을 붓고 끓으면 순두부를 크게 떠 넣는다\n3. 대파를 넣고 계란을 깨 넣는다\n4. 치즈를 올리고 불을 끈다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/sundubu_stew.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "소떡소떡",
+    "category": "간식",
+    "summary": "달콤 매콤한 양념의 소시지와 떡",
+    "cook_time": 15,
+    "ingredients": "비엔나 소시지, 떡볶이 떡, 고추장, 케첩, 올리고당, 다진 마늘",
+    "steps": "1. 소시지에 칼집을 내고 떡은 데쳐 둔다\n2. 팬에 소시지와 떡을 노릇하게 굽는다\n3. 고추장, 케첩, 올리고당, 다진 마늘로 양념을 만든다\n4. 양념을 넣고 졸이듯 버무린다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/sotteok.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "팽이버섯 튀김",
+    "category": "간식",
+    "summary": "겉은 바삭하고 속은 쫄깃한 버섯 튀김",
+    "cook_time": 15,
+    "ingredients": "팽이버섯, 튀김가루, 전분, 물, 소금, 식용유",
+    "steps": "1. 팽이버섯 밑동을 자르고 결대로 넓게 찢는다\n2. 튀김가루와 전분, 찬물로 반죽을 만든다\n3. 버섯에 반죽을 얇게 입힌다\n4. 기름에 바삭하게 튀기고 소금을 살짝 뿌린다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/enoki_fry.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "양념 군만두",
+    "category": "간식",
+    "summary": "군만두에 매콤달콤한 양념을 입힌 간식",
+    "cook_time": 15,
+    "ingredients": "냉동 만두, 고추장, 고춧가루, 간장, 올리고당, 식용유",
+    "steps": "1. 팬에 기름을 두르고 만두를 노릇하게 굽는다\n2. 고추장, 고춧가루, 간장, 올리고당으로 양념을 만든다\n3. 약불에서 양념을 넣는다\n4. 만두에 양념이 고루 묻도록 굴린다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/spicy_dumpling.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "양배추 계란전",
+    "category": "간식",
+    "summary": "오코노미야키 느낌의 간단한 양배추전",
+    "cook_time": 15,
+    "ingredients": "양배추, 계란, 부침가루, 물, 마요네즈, 돈가스 소스",
+    "steps": "1. 양배추를 얇게 채 썬다\n2. 계란, 부침가루, 물을 섞어 양배추와 버무린다\n3. 팬에 둥글게 펴서 앞뒤로 노릇하게 굽는다\n4. 돈가스 소스와 마요네즈를 뿌린다",
+    "img_src": "https://raw.githubusercontent.com/donut74/recipe-book/main/cabbage_pancake.jpeg"
+  }
+]
